@@ -452,3 +452,39 @@ html[data-theme="dark"] { color-scheme: dark; --sky-soft: #14303b; --ink: #e4f2f
 .ios-ic { display: inline-block; min-width: 26px; text-align: center; background: var(--sky-soft); border-radius: 8px; }
 .ios-note { margin: 0 0 14px; font-size: 13px; color: var(--muted); }
 [data-theme="dark"] .ios-box { background: #112832; }
+
+/* ===== تحسينات التصميم ===== */
+html { scroll-behavior: smooth; }
+.btns .btn { flex: 1 1 140px; }
+
+/* زر عرض الكل */
+.more-btn { display: block; width: 100%; margin-top: 10px; padding: 10px; border: 1px dashed var(--teal); border-radius: 12px; background: var(--sky-soft); color: var(--teal-dark); font: inherit; font-weight: 700; cursor: pointer; transition: background .2s, transform .2s; }
+.more-btn:hover { background: var(--line); }
+.more-btn:active { transform: scale(.98); }
+
+/* شارة الشبكة */
+.net { display: inline-block; margin-inline-start: 6px; padding: 1px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: #fff; }
+.net.zain { background: #8cc63f; } .net.asia { background: #e2231a; } .net.korek { background: #f39200; } .net.other { background: #8fb2bf; }
+
+/* إحصاءات دائرية */
+.stat .bar { display: none; }
+.pc { display: grid; place-items: center; width: 56px; height: 56px; margin: 8px auto 0; border-radius: 50%; font-weight: 800; color: var(--ink);
+  background: radial-gradient(circle closest-side, var(--inner, #fff) 66%, transparent 68%), conic-gradient(var(--c, var(--teal)) calc(var(--p, 0) * 1%), var(--sky-soft) 0); }
+#pcZain { --c: #8cc63f; } #pcAsia { --c: #e2231a; } #pcKorek { --c: #f39200; }
+[data-theme="dark"] .pc { --inner: #112832; }
+
+/* ميداليات الفائزين */
+.avatar.silver { background: linear-gradient(135deg, #e6edf0, #aab7be); color: #3b4a52; box-shadow: 0 4px 10px rgba(130,150,160,.35); }
+.avatar.bronze { background: linear-gradient(135deg, #f0b27a, #b9692b); color: #4a2606; box-shadow: 0 4px 10px rgba(185,105,43,.35); }
+
+/* شريط التنقل السفلي للجوال */
+.bnav { display: none; }
+@media (max-width: 700px) {
+  body { padding-bottom: 72px; }
+  .bnav { display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 100; justify-content: space-around; padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); background: var(--white); border-top: 1px solid var(--line); box-shadow: 0 -6px 18px rgba(20,184,176,.12); }
+  .bnav a { flex: 1; text-align: center; text-decoration: none; color: var(--muted); font-size: 12px; font-weight: 700; line-height: 1.3; padding: 4px 0; border-radius: 10px; }
+  .bnav a i { display: block; font-style: normal; font-size: 18px; }
+  .bnav a:active { background: var(--sky-soft); color: var(--teal-dark); }
+  body.locked .bnav { display: none; }
+}
+[data-theme="dark"] .bnav { background: #112832; }
