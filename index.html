@@ -71,7 +71,8 @@
       <p class="error" id="error"></p>
 
       <div class="btns">
-        <button class="btn primary" id="saveBtn">إضافة وإرسال واتساب</button>
+        <button class="btn primary" id="saveBtn">إضافة</button>
+        <button class="btn accent" id="saveWaBtn">إضافة وإرسال واتساب</button>
         <button class="btn ghost hidden" id="cancelBtn">إلغاء التعديل</button>
       </div>
 
@@ -114,7 +115,7 @@
       </details>
     </section>
 
-    <section class="card">
+    <section class="card" id="listCard">
       <div class="list-head">
         <h2>المشاركون <span class="badge" id="count">0</span></h2>
         <div class="tools">
@@ -127,6 +128,7 @@
 
       <div id="winner"></div>
       <div id="list"></div>
+      <div id="moreWrap"></div>
     </section>
 
     <section class="card hidden" id="winnersCard">
@@ -203,6 +205,20 @@
       <button class="btn primary" id="iosClose" type="button" style="width:100%">فهمت</button>
     </div>
   </div>
+
+  <nav class="bnav" aria-label="التنقل">
+
+    <a href="#formCard"><i>➕</i>إضافة</a>
+
+    <a href="#listCard"><i>👥</i>المشاركون</a>
+
+    <a href="#drawCard"><i>🎲</i>السحب</a>
+
+    <a href="#dataCard"><i>⚙️</i>البيانات</a>
+
+  </nav>
+
+
 
   <section id="printArea"></section>
 
